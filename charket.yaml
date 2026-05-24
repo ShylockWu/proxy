@@ -1,0 +1,10 @@
+rules:
+  - DOMAIN-SUFFIX,sfdc.net,DIRECT
+  - DOMAIN-SUFFIX,sites.com,DIRECT
+  - DOMAIN-SUFFIX,site.com,DIRECT
+  - DOMAIN-SUFFIX,sfdcstatic.com,DIRECT
+  - DOMAIN-SUFFIX,documentforce.com,DIRECT
+  - DOMAIN-SUFFIX,lightning.com,DIRECT
+  - DOMAIN-SUFFIX,force.com,DIRECT
+  - DOMAIN-SUFFIX,salesforce.com,DIRECT
+  - DOMAIN-SUFFIX,charket.com.cn,DIRECT
